@@ -1,0 +1,19 @@
+# Lo que no necesita la imagen
+.git
+.gitignore
+.dockerignore
+README.md
+
+# Secretos y copias: nunca dentro de la imagen
+.env
+.env.*
+*.pem
+*.key
+backups/
+*.sql
+*.sql.gz
+*.tar.gz
+
+.DS_Store
+.idea/
+.vscode/
